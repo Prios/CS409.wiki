@@ -29,9 +29,26 @@
 
 ### Solution/Approaches
 
+* Refer to the latest state-of-the-art techniques used for classifying english comments.
+* Build a deep learning model that can classify toxic comments.
+* Improve and tune the model to suit better in the context of the Korean language.
+
 #### Function
 
+To be implemented incrementally in the following order:
+
+1. Determine if a comment contains advertisement (binary classification)
+2. Categorize the comments into different themes of toxicity (insult, hatred, etc...)
+3. Measure the toxicity of a comment based on a metric developed by our team
+
+Backlog:
+
+1. Emotional detection and recognition of comments
+
 #### Technical challenges
+
+1. NLP with Korean has fewer resources than with English.
+2. Existing techniques that work for English may not be suited for Korean.
 
 ### Schedule
 
