@@ -17,7 +17,7 @@
 
 #### Problems
 
-#### Issues in society
+#### Issues in Society
 
 1. [[사설]인터넷 욕설 유형 11만개가 넘는다니](http://www.etnews.com/20180905000312)
 2. [[노트북을 열며] 네이버가 댓글 없애야 하는 4가지 이유](https://news.joins.com/article/22569708)
