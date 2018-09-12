@@ -68,12 +68,20 @@ Backlog:
 ### Schedule
 
 #### Sprint1 (Sep 17 ~ Sep 28)
+
 #### Sprint2 (Oct 1 ~ Oct 12)
 #### Sprint3 (Oct 15 ~ Oct 26)
+* **Midterm Week**
+* Midterm presentation
+* Project Documentation (1st. Doc.) Due
+  
 #### Sprint4 (Oct 29 ~ Nov 9)
 #### Sprint5 (Nov 12 ~ Nov 23)
 #### Sprint6 (Nov 26 ~ Dec 7)
 #### Sprint7 (Dec 10 ~ Dec 21)
+* **Final Week**
+* Final presentation
+* Project Documentation (Revised. Doc.) Due
 
 ### R&R (Role & Responsibility)
 
