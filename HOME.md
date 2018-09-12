@@ -32,7 +32,8 @@
 4. [Detecting Insults in Social Commentary](https://www.kaggle.com/c/detecting-insults-in-social-commentary)
 5. [(Dataset) May 2015 Reddit Comments](https://www.kaggle.com/c/itesm-toxic-comment-classification)
 6. [(Dataset) toxic-comment](https://www.kaggle.com/miemiekurisu/toxiccomment)
-7. [New York Times Comments](https://www.kaggle.com/aashita/nyt-comments)
+7. [(Dataset) New York Times Comments](https://www.kaggle.com/aashita/nyt-comments)
+
 ### Solution/Approaches
 
 * Refer to the latest state-of-the-art techniques used for classifying english comments.
