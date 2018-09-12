@@ -26,7 +26,13 @@
 3. 
 
 ### Related work
-
+1. [Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge)
+2. [Toxic Comment Detection, Competition-2, 2018](https://www.kaggle.com/c/competition-2-lingvo-hse-2018-toxic-comment)
+3. [ITESM Toxic Comment Classification](https://www.kaggle.com/c/itesm-toxic-comment-classification)
+4. [Detecting Insults in Social Commentary](https://www.kaggle.com/c/detecting-insults-in-social-commentary)
+5. [(Dataset) May 2015 Reddit Comments](https://www.kaggle.com/c/itesm-toxic-comment-classification)
+6. [(Dataset) toxic-comment](https://www.kaggle.com/miemiekurisu/toxiccomment)
+7. [New York Times Comments](https://www.kaggle.com/aashita/nyt-comments)
 ### Solution/Approaches
 
 #### Function
