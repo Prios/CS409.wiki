@@ -17,13 +17,13 @@
 
 #### Problems
 
-Issues in society
+#### Issues in society
 
 1. [[사설]인터넷 욕설 유형 11만개가 넘는다니](http://www.etnews.com/20180905000312)
 2. [[노트북을 열며] 네이버가 댓글 없애야 하는 4가지 이유](https://news.joins.com/article/22569708)
 3. [[취재파일] 어느 중소업체 사장의 충격…댓글 문화의 일그러진 자화상](https://news.sbs.co.kr/news/endPage.do?news_id=N1004669174)
 
-Issues in Naver
+#### Issues in Naver
 
 1. Lack of Resources to control users' comments from CS Departments.
 2. Legal Risk occurred
