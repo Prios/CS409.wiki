@@ -7,7 +7,7 @@
 * 팀원2: 10 이재서
 * 팀원3: 14 이승우
 
-### Project Objective
+### [Project Objective](https://github.com/Prios/CS409/wiki/Project-Objective)
 
 ### Problem/Requirement
 
