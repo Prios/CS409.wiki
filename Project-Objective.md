@@ -53,4 +53,43 @@
 
 ### R&R (Role & Responsibility)
 
+#### 김성민
+* Mentor
+* Product Owner
+
+#### 이한길
+* Dev Obs
+* Project Manager (Scrum Master)
+* Sponsor(Coffee & Meal)
+
+#### 이재서
+* Model Developer
+* Software Designer
+
+#### 이승우
+* Model Developer
+* Software Designer
+
 ### Constraints
+
+#### Risk
+* 휴학
+* 드랍
+* 출산
+
+#### Resources
+* Server / Testing Device
+
+#### Quality
+* Execution time
+* Analytics accuracy
+
+#### Scope
+* Did we solve the first problem?
+* Can we expand our scope to other categories?
+
+#### Time
+* Did we finish until sprint duration? 
+
+#### Cost
+* Can 한길 pay all the coffee and meals during the projects?
