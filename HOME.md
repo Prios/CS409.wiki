@@ -65,14 +65,21 @@ Backlog:
 1. NLP with Korean has fewer resources than with English.
 2. Existing techniques that work for English may not be suited for Korean.
 
-### Schedule
+### Schedule (tentative)
 
 #### Sprint1 (Sep 17 ~ Sep 28)
+Research of related work
+Analyze / familiarize with domain (+ data)
 #### Sprint2 (Oct 1 ~ Oct 12)
+Implementation of simple binary classification model
 #### Sprint3 (Oct 15 ~ Oct 26)
+
 #### Sprint4 (Oct 29 ~ Nov 9)
+Implementation of themed classification model
 #### Sprint5 (Nov 12 ~ Nov 23)
+Implementation of toxicity scale scoring model
 #### Sprint6 (Nov 26 ~ Dec 7)
+Implementation of emotion detection and analysis model
 #### Sprint7 (Dec 10 ~ Dec 21)
 
 ### R&R (Role & Responsibility)
