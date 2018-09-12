@@ -7,7 +7,7 @@
 * 팀원2: 10 이재서
 * 팀원3: 14 이승우
 
-### [Project Objective](https://github.com/Prios/CS409/wiki/Project-Objective)
+### Project Objective
 #### 멘토의 요청
 > **데이터 분석**을 통해 댓글 사용자에게 불편을 끼 칠 수 있는 **유해 댓글**에 대한 효과적인 대응 방안 또는 **모델의 제시**
 
