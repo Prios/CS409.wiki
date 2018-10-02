@@ -41,3 +41,4 @@
 ![](http://i.imgur.com/Q8zv6TQ.png)
 ![](http://i.imgur.com/H9UoXdC.png)
 * XAI (explainable AI) - machine learning models that can be explained
+![](http://img.khan.co.kr/news/2018/02/18/l_2018021801002169100179382.jpg)
