@@ -38,4 +38,5 @@
 
 
 * LSTM - for sequential input such as video or text
+![](http://i.imgur.com/H9UoXdC.png)
 * XAI (explainable AI) - machine learning models that can be explained
