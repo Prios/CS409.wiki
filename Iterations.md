@@ -35,3 +35,7 @@ basic model
 ## Results
 
 ![](https://i.imgur.com/txNbysj.png)
+
+## Related Code
+
+https://github.com/Prios/CS409/blob/char-model-basic/char_based_model_0.1.ipynb
